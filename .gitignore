@@ -1,0 +1,9 @@
+node_modules
+client/node_modules
+backend/node_modules
+frontend/node_modules
+backend/database.sqlite
+backend/models/cadence.db*
+.env
+dist
+opencode-desktop-win-x64.exe
